@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Incoming CoA & EN 10204 3.1 MTR Automated QC Gate (Spec Intel)\n\nAutomates incoming supplier **Certificate of Analysis (CoA)** and **EN 10204 3.1 Mill Test Report (MTR)** verification before ERP inventory release.\n\n### Required Environment Variables\n1. `SPEC_INTEL_BASE_URL` (default `https://spec.novrana.com` or RapidAPI host)\n2. `NOVRANA_SERVICE_KEY` (or `RAPIDAPI_KEY`)\n3. Slack / Email credentials for quarantine alerts on `AUTO_HOLD_BLOCKED`.",
+        "content": "## Incoming CoA & EN 10204 3.1 MTR Automated QC Gate (Spec Intel)\n\nAutomates incoming supplier **Certificate of Analysis (CoA)** and **EN 10204 3.1 Mill Test Report (MTR)** verification before ERP inventory release.\n\n### Required Environment Variables\n1. `SPEC_INTEL_BASE_URL` (default `https://spec.novrana.com` or RapidAPI host)\n2. `NOVRANA_SERVICE_KEY` (or `RAPIDAPI_KEY`)\n3. `NOVRANA_ACCOUNT_ID` (locked tenant account ID, default `acc_n8n_qc_gate`)\n4. Slack / Email credentials for quarantine alerts on `AUTO_HOLD_BLOCKED`.",
         "height": 260,
         "width": 540,
         "color": 4
@@ -41,7 +41,7 @@
             },
             {
               "name": "X-Novrana-Account-Id",
-              "value": "={{ $json.body?.accountId || 'acc_n8n_qc_gate' }}"
+              "value": "={{ $env.NOVRANA_ACCOUNT_ID || 'acc_n8n_qc_gate' }}"
             }
           ]
         },
@@ -103,13 +103,13 @@
             },
             {
               "name": "X-Novrana-Account-Id",
-              "value": "={{ $('Incoming CoA / MTR Webhook').first().json.body?.accountId || 'acc_n8n_qc_gate' }}"
+              "value": "={{ $env.NOVRANA_ACCOUNT_ID || 'acc_n8n_qc_gate' }}"
             }
           ]
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ standardSlug: $json.evaluation.standardSlug || undefined, lotNumber: $json.evaluation.lotNumber || undefined, heatNumber: $json.evaluation.heatNumber || undefined, issuerName: $json.evaluation.issuerName || 'Verified Incoming Supplier', measurements: $json.extractedMeasurements }) }}",
+        "jsonBody": "={{ JSON.stringify({ standardSlug: $json.evaluation.standardSlug || undefined, customStandard: $json.evaluation.standardSlug ? undefined : { code: $json.evaluation.standardCode || 'PARSED-INLINE-COA', name: $json.evaluation.materialName || 'Parsed Supplier Certificate Specification', category: $json.evaluation.category || 'industrial_chemicals', docType: $json.evaluation.docType || 'COA', parameters: ($json.evaluation.parameters || []).map(p => ({ parameter: p.key, name: p.name, unit: p.unit, min: p.effectiveMin, max: p.effectiveMax, decimals: p.decimals ?? undefined, qualitativeExpected: p.qualitativeExpected, testMethod: p.testMethod, required: false })) }, lotNumber: $json.evaluation.lotNumber || undefined, heatNumber: $json.evaluation.heatNumber || undefined, issuerName: $json.evaluation.issuerName || 'Verified Incoming Supplier', measurements: $json.extractedMeasurements }) }}",
         "options": {
           "timeout": 15000
         }

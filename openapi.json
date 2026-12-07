@@ -12,6 +12,20 @@
     }
   ],
   "components": {
+    "securitySchemes": {
+      "RapidApiProxySecret": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-RapidAPI-Proxy-Secret",
+        "description": "RapidAPI Marketplace gateway proxy secret (paired with X-RapidAPI-User tenant header)."
+      },
+      "NovranaServiceKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Novrana-Service-Key",
+        "description": "Novrana Hub / Invoice internal service-to-service key (paired with X-Novrana-Account-Id)."
+      }
+    },
     "schemas": {},
     "parameters": {}
   },
@@ -19,6 +33,14 @@
     "/v1/evaluate": {
       "post": {
         "summary": "Evaluate Batch CoA / EN 10204 3.1 MTR Tolerance, Cp/Cpk & Forgery Physics",
+        "security": [
+          {
+            "RapidApiProxySecret": []
+          },
+          {
+            "NovranaServiceKey": []
+          }
+        ],
         "requestBody": {
           "content": {
             "application/json": {
@@ -137,7 +159,7 @@
                           ]
                         },
                         "minItems": 1,
-                        "maxItems": 80,
+                        "maxItems": 120,
                         "description": "Custom parameter tolerance definitions"
                       }
                     },
@@ -855,6 +877,14 @@
     "/v1/parse-validate": {
       "post": {
         "summary": "Parse Raw OCR / PDF / CSV CoA or MTR Text & Validate Against Material Standard",
+        "security": [
+          {
+            "RapidApiProxySecret": []
+          },
+          {
+            "NovranaServiceKey": []
+          }
+        ],
         "requestBody": {
           "content": {
             "application/json": {
@@ -979,7 +1009,7 @@
                           ]
                         },
                         "minItems": 1,
-                        "maxItems": 80,
+                        "maxItems": 120,
                         "description": "Custom parameter tolerance definitions"
                       }
                     },
@@ -1754,6 +1784,14 @@
     "/v1/seal": {
       "post": {
         "summary": "Issue Ed25519 Cryptographic CoA / EN 10204 3.1 MTR Anti-Forgery Seal",
+        "security": [
+          {
+            "RapidApiProxySecret": []
+          },
+          {
+            "NovranaServiceKey": []
+          }
+        ],
         "requestBody": {
           "content": {
             "application/json": {
@@ -1872,7 +1910,7 @@
                           ]
                         },
                         "minItems": 1,
-                        "maxItems": 80,
+                        "maxItems": 120,
                         "description": "Custom parameter tolerance definitions"
                       }
                     },
@@ -2868,6 +2906,24 @@
                 }
               }
             }
+          },
+          "503": {
+            "description": "Signing key not configured",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
           }
         }
       }
@@ -2875,6 +2931,14 @@
     "/v1/verify": {
       "post": {
         "summary": "Verify Ed25519 Certificate Signature, SHA-256 Digest & Live D1 Revocation State",
+        "security": [
+          {
+            "RapidApiProxySecret": []
+          },
+          {
+            "NovranaServiceKey": []
+          }
+        ],
         "requestBody": {
           "content": {
             "application/json": {
@@ -3425,6 +3489,24 @@
                 }
               }
             }
+          },
+          "503": {
+            "description": "Signing key not configured",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
           }
         }
       }
@@ -3432,6 +3514,14 @@
     "/v1/revoke": {
       "post": {
         "summary": "Revoke / Recall Issued Batch Certificate Seal (Strictly Tenant-Isolated)",
+        "security": [
+          {
+            "RapidApiProxySecret": []
+          },
+          {
+            "NovranaServiceKey": []
+          }
+        ],
         "requestBody": {
           "content": {
             "application/json": {
@@ -3514,6 +3604,24 @@
               }
             }
           },
+          "400": {
+            "description": "Validation error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
           "401": {
             "description": "Unauthorized",
             "content": {
@@ -3574,6 +3682,14 @@
     "/v1/compare-batches": {
       "post": {
         "summary": "Compare 2-10 Supplier Batches / Lots by Quality Score, Cpk & Parameter Drift",
+        "security": [
+          {
+            "RapidApiProxySecret": []
+          },
+          {
+            "NovranaServiceKey": []
+          }
+        ],
         "requestBody": {
           "content": {
             "application/json": {
@@ -3691,7 +3807,7 @@
                           ]
                         },
                         "minItems": 1,
-                        "maxItems": 80,
+                        "maxItems": 120,
                         "description": "Custom parameter tolerance definitions"
                       }
                     },
@@ -4526,6 +4642,14 @@
     "/v1/evaluate/batch": {
       "post": {
         "summary": "Bulk Evaluate Up to 50 Batch Specifications in One Call",
+        "security": [
+          {
+            "RapidApiProxySecret": []
+          },
+          {
+            "NovranaServiceKey": []
+          }
+        ],
         "requestBody": {
           "content": {
             "application/json": {
@@ -4649,7 +4773,7 @@
                                 ]
                               },
                               "minItems": 1,
-                              "maxItems": 80,
+                              "maxItems": 120,
                               "description": "Custom parameter tolerance definitions"
                             }
                           },
@@ -5818,6 +5942,93 @@
                     }
                   },
                   "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "summary": "Liveness Health Check",
+        "responses": {
+          "200": {
+            "description": "Gateway health and standards catalog count",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "service": {
+                      "type": "string"
+                    },
+                    "standardsCount": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "ok",
+                    "service",
+                    "standardsCount"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/readyz": {
+      "get": {
+        "summary": "Readiness Probe (Validates Gateway Auth & Ed25519 Signing Key Configuration)",
+        "responses": {
+          "200": {
+            "description": "Gateway secrets and Ed25519 signing key verified",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    }
+                  },
+                  "required": [
+                    "ok"
+                  ]
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Gateway authentication or Ed25519 signing key misconfigured",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean",
+                      "enum": [
+                        false
+                      ]
+                    },
+                    "error": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "ok",
                     "error"
                   ]
                 }
