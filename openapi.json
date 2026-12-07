@@ -83,10 +83,11 @@
                         "type": "string",
                         "enum": [
                           "COA",
-                          "EN_10204_3_1_MTR"
+                          "EN_10204_3_1_MTR",
+                          "EN_10204_2_2_TR"
                         ],
                         "default": "COA",
-                        "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                        "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                       },
                       "parameters": {
                         "type": "array",
@@ -270,7 +271,8 @@
                     "type": "string",
                     "enum": [
                       "COA",
-                      "EN_10204_3_1_MTR"
+                      "EN_10204_3_1_MTR",
+                      "EN_10204_2_2_TR"
                     ],
                     "description": "Certificate type override (COA or EN_10204_3_1_MTR)"
                   },
@@ -410,9 +412,10 @@
                       "type": "string",
                       "enum": [
                         "COA",
-                        "EN_10204_3_1_MTR"
+                        "EN_10204_3_1_MTR",
+                        "EN_10204_2_2_TR"
                       ],
-                      "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                      "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                     },
                     "roundingMode": {
                       "type": "string",
@@ -934,10 +937,11 @@
                         "type": "string",
                         "enum": [
                           "COA",
-                          "EN_10204_3_1_MTR"
+                          "EN_10204_3_1_MTR",
+                          "EN_10204_2_2_TR"
                         ],
                         "default": "COA",
-                        "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                        "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                       },
                       "parameters": {
                         "type": "array",
@@ -1118,9 +1122,10 @@
                     "type": "string",
                     "enum": [
                       "COA",
-                      "EN_10204_3_1_MTR"
+                      "EN_10204_3_1_MTR",
+                      "EN_10204_2_2_TR"
                     ],
-                    "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                    "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                   },
                   "en10204Type": {
                     "type": "string",
@@ -1311,9 +1316,10 @@
                           "type": "string",
                           "enum": [
                             "COA",
-                            "EN_10204_3_1_MTR"
+                            "EN_10204_3_1_MTR",
+                            "EN_10204_2_2_TR"
                           ],
-                          "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                          "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                         },
                         "roundingMode": {
                           "type": "string",
@@ -1836,10 +1842,11 @@
                         "type": "string",
                         "enum": [
                           "COA",
-                          "EN_10204_3_1_MTR"
+                          "EN_10204_3_1_MTR",
+                          "EN_10204_2_2_TR"
                         ],
                         "default": "COA",
-                        "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                        "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                       },
                       "parameters": {
                         "type": "array",
@@ -2023,7 +2030,8 @@
                     "type": "string",
                     "enum": [
                       "COA",
-                      "EN_10204_3_1_MTR"
+                      "EN_10204_3_1_MTR",
+                      "EN_10204_2_2_TR"
                     ],
                     "description": "Certificate type override (COA or EN_10204_3_1_MTR)"
                   },
@@ -2217,9 +2225,10 @@
                           "type": "string",
                           "enum": [
                             "COA",
-                            "EN_10204_3_1_MTR"
+                            "EN_10204_3_1_MTR",
+                            "EN_10204_2_2_TR"
                           ],
-                          "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                          "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                         },
                         "standardSlug": {
                           "type": [
@@ -2423,9 +2432,10 @@
                           "type": "string",
                           "enum": [
                             "COA",
-                            "EN_10204_3_1_MTR"
+                            "EN_10204_3_1_MTR",
+                            "EN_10204_2_2_TR"
                           ],
-                          "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                          "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                         },
                         "roundingMode": {
                           "type": "string",
@@ -2970,9 +2980,10 @@
                         "type": "string",
                         "enum": [
                           "COA",
-                          "EN_10204_3_1_MTR"
+                          "EN_10204_3_1_MTR",
+                          "EN_10204_2_2_TR"
                         ],
-                        "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                        "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                       },
                       "standardSlug": {
                         "type": [
@@ -3194,9 +3205,10 @@
                         "ACTIVE",
                         "REVOKED",
                         "SUPERSEDED",
+                        "UNKNOWN_OFFLINE",
                         null
                       ],
-                      "description": "Lifecycle state of a cryptographic batch certificate seal"
+                      "description": "Verified lifecycle state of a cryptographic batch certificate seal"
                     },
                     "signatureValid": {
                       "type": "boolean"
@@ -3254,9 +3266,10 @@
                           "type": "string",
                           "enum": [
                             "COA",
-                            "EN_10204_3_1_MTR"
+                            "EN_10204_3_1_MTR",
+                            "EN_10204_2_2_TR"
                           ],
-                          "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                          "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                         },
                         "standardSlug": {
                           "type": [
@@ -3734,10 +3747,11 @@
                         "type": "string",
                         "enum": [
                           "COA",
-                          "EN_10204_3_1_MTR"
+                          "EN_10204_3_1_MTR",
+                          "EN_10204_2_2_TR"
                         ],
                         "default": "COA",
-                        "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                        "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                       },
                       "parameters": {
                         "type": "array",
@@ -4183,9 +4197,10 @@
                                 "type": "string",
                                 "enum": [
                                   "COA",
-                                  "EN_10204_3_1_MTR"
+                                  "EN_10204_3_1_MTR",
+                                  "EN_10204_2_2_TR"
                                 ],
-                                "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                                "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                               },
                               "roundingMode": {
                                 "type": "string",
@@ -4710,10 +4725,11 @@
                               "type": "string",
                               "enum": [
                                 "COA",
-                                "EN_10204_3_1_MTR"
+                                "EN_10204_3_1_MTR",
+                                "EN_10204_2_2_TR"
                               ],
                               "default": "COA",
-                              "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                              "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                             },
                             "parameters": {
                               "type": "array",
@@ -4897,7 +4913,8 @@
                           "type": "string",
                           "enum": [
                             "COA",
-                            "EN_10204_3_1_MTR"
+                            "EN_10204_3_1_MTR",
+                            "EN_10204_2_2_TR"
                           ],
                           "description": "Certificate type override (COA or EN_10204_3_1_MTR)"
                         },
@@ -5067,9 +5084,10 @@
                             "type": "string",
                             "enum": [
                               "COA",
-                              "EN_10204_3_1_MTR"
+                              "EN_10204_3_1_MTR",
+                              "EN_10204_2_2_TR"
                             ],
-                            "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                            "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                           },
                           "roundingMode": {
                             "type": "string",
@@ -5553,12 +5571,13 @@
               "type": "string",
               "enum": [
                 "COA",
-                "EN_10204_3_1_MTR"
+                "EN_10204_3_1_MTR",
+                "EN_10204_2_2_TR"
               ],
-              "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+              "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
             },
             "required": false,
-            "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)",
+            "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)",
             "name": "docType",
             "in": "query"
           },
@@ -5621,9 +5640,10 @@
                             "type": "string",
                             "enum": [
                               "COA",
-                              "EN_10204_3_1_MTR"
+                              "EN_10204_3_1_MTR",
+                              "EN_10204_2_2_TR"
                             ],
-                            "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                            "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                           },
                           "unsOrCas": {
                             "type": [
@@ -5815,9 +5835,10 @@
                       "type": "string",
                       "enum": [
                         "COA",
-                        "EN_10204_3_1_MTR"
+                        "EN_10204_3_1_MTR",
+                        "EN_10204_2_2_TR"
                       ],
-                      "description": "Certificate document standard: COA (Certificate of Analysis) or EN_10204_3_1_MTR (Mill Test Report)"
+                      "description": "Certificate document standard: COA (Certificate of Analysis), EN_10204_3_1_MTR (EN 10204 3.1 Mill Test Report), or EN_10204_2_2_TR (EN 10204 2.2 Test Report)"
                     },
                     "unsOrCas": {
                       "type": [

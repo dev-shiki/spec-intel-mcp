@@ -47,7 +47,7 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ rawText: $json.body?.rawText || $json.rawText, standardSlug: $json.body?.standardSlug || $json.standardSlug, roundingMode: 'ASTM_E29_ROUNDING' }) }}",
+        "jsonBody": "={{ JSON.stringify({ rawText: $json.body?.rawText || $json.rawText, standardSlug: ($json.body?.standardSlug || $json.standardSlug) || undefined, roundingMode: 'ASTM_E29_ROUNDING' }) }}",
         "options": {
           "timeout": 15000
         }
@@ -109,7 +109,7 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ standardSlug: $json.evaluation.standardSlug || undefined, customStandard: $json.evaluation.standardSlug ? undefined : { code: $json.evaluation.standardCode || 'PARSED-INLINE-COA', name: $json.evaluation.materialName || 'Parsed Supplier Certificate Specification', category: $json.evaluation.category || 'industrial_chemicals', docType: $json.evaluation.docType || 'COA', parameters: ($json.evaluation.parameters || []).map(p => ({ parameter: p.key, name: p.name, unit: p.unit, min: p.effectiveMin, max: p.effectiveMax, decimals: p.decimals ?? undefined, qualitativeExpected: p.qualitativeExpected, testMethod: p.testMethod, required: false })) }, lotNumber: $json.evaluation.lotNumber || undefined, heatNumber: $json.evaluation.heatNumber || undefined, issuerName: $json.evaluation.issuerName || 'Verified Incoming Supplier', measurements: $json.extractedMeasurements }) }}",
+        "jsonBody": "={{ JSON.stringify({ standardSlug: $json.evaluation?.standardSlug || undefined, customStandard: $json.evaluation?.standardSlug ? undefined : { code: $json.evaluation?.standardCode || 'PARSED-INLINE-COA', name: $json.evaluation?.materialName || 'Parsed Supplier Certificate Specification', category: $json.evaluation?.category || 'industrial_chemicals', docType: $json.evaluation?.docType || 'COA', parameters: ($json.evaluation?.parameters || []).map(p => ({ parameter: p.key, name: p.name, unit: p.unit, min: p.effectiveMin, max: p.effectiveMax, decimals: p.decimals ?? undefined, qualitativeExpected: p.qualitativeExpected, testMethod: p.testMethod, required: false })) }, docType: $json.evaluation?.docType || undefined, en10204Type: $json.extractedMetadata?.en10204Type || undefined, lotNumber: $json.evaluation?.lotNumber || undefined, heatNumber: $json.evaluation?.heatNumber || undefined, issuerName: $json.evaluation?.issuerName || 'Verified Incoming Supplier', buyerName: $json.evaluation?.buyerName || undefined, declaredCev: $json.extractedMetadata?.declaredCev ?? undefined, measurements: $json.extractedMeasurements }) }}",
         "options": {
           "timeout": 15000
         }
