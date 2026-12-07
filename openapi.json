@@ -3892,6 +3892,15 @@
                     },
                     "maxItems": 60
                   },
+                  "overrideStrategy": {
+                    "type": "string",
+                    "enum": [
+                      "STRICTEST",
+                      "BUYER_REPLACE"
+                    ],
+                    "default": "STRICTEST",
+                    "description": "STRICTEST takes tighter inner bounds between base standard and customer override; BUYER_REPLACE replaces specified bounds directly"
+                  },
                   "roundingMode": {
                     "type": "string",
                     "enum": [
