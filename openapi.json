@@ -3,7 +3,7 @@
   "info": {
     "title": "Spec Intel - Industrial CoA, EN 10204 3.1 MTR & Ed25519 Anti-Forgery API",
     "version": "1.0.0",
-    "description": "Deterministic ASTM E29 half-to-even rounding, Six-Sigma Cp/Cpk capability, EN 10204 3.1 steel weldability (IIW CEV & Ito-Bessyo Pcm), 7 forgery heuristics, 60+ global industrial material standards, and Ed25519 cryptographic seals."
+    "description": "Deterministic ASTM E29 half-to-even rounding, ASTM E140 hardness equivalence (HRC, HBW, HV, HRB), multi-column horizontal MTR parsing, Six-Sigma Cp/Cpk capability, EN 10204 3.1 steel weldability (IIW CEV & Ito-Bessyo Pcm), 8 forgery heuristics, 60+ global industrial material standards, and Ed25519 cryptographic seals."
   },
   "servers": [
     {
@@ -757,7 +757,8 @@
                               "DECLARED_CEV_MISMATCH",
                               "BOUNDARY_CLAMPING_ANOMALY",
                               "MISSING_EN10204_3_1_TRACEABILITY",
-                              "ZERO_VARIANCE_MULTI_SAMPLE"
+                              "ZERO_VARIANCE_MULTI_SAMPLE",
+                              "HARDNESS_TENSILE_INCONSISTENCY"
                             ],
                             "description": "Deterministic forgery or metallurgy physics anomaly code"
                           },
@@ -1657,7 +1658,8 @@
                                   "DECLARED_CEV_MISMATCH",
                                   "BOUNDARY_CLAMPING_ANOMALY",
                                   "MISSING_EN10204_3_1_TRACEABILITY",
-                                  "ZERO_VARIANCE_MULTI_SAMPLE"
+                                  "ZERO_VARIANCE_MULTI_SAMPLE",
+                                  "HARDNESS_TENSILE_INCONSISTENCY"
                                 ],
                                 "description": "Deterministic forgery or metallurgy physics anomaly code"
                               },
@@ -2768,7 +2770,8 @@
                                   "DECLARED_CEV_MISMATCH",
                                   "BOUNDARY_CLAMPING_ANOMALY",
                                   "MISSING_EN10204_3_1_TRACEABILITY",
-                                  "ZERO_VARIANCE_MULTI_SAMPLE"
+                                  "ZERO_VARIANCE_MULTI_SAMPLE",
+                                  "HARDNESS_TENSILE_INCONSISTENCY"
                                 ],
                                 "description": "Deterministic forgery or metallurgy physics anomaly code"
                               },
@@ -4518,7 +4521,8 @@
                                         "DECLARED_CEV_MISMATCH",
                                         "BOUNDARY_CLAMPING_ANOMALY",
                                         "MISSING_EN10204_3_1_TRACEABILITY",
-                                        "ZERO_VARIANCE_MULTI_SAMPLE"
+                                        "ZERO_VARIANCE_MULTI_SAMPLE",
+                                        "HARDNESS_TENSILE_INCONSISTENCY"
                                       ],
                                       "description": "Deterministic forgery or metallurgy physics anomaly code"
                                     },
@@ -5401,7 +5405,8 @@
                                     "DECLARED_CEV_MISMATCH",
                                     "BOUNDARY_CLAMPING_ANOMALY",
                                     "MISSING_EN10204_3_1_TRACEABILITY",
-                                    "ZERO_VARIANCE_MULTI_SAMPLE"
+                                    "ZERO_VARIANCE_MULTI_SAMPLE",
+                                    "HARDNESS_TENSILE_INCONSISTENCY"
                                   ],
                                   "description": "Deterministic forgery or metallurgy physics anomaly code"
                                 },
